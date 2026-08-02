@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emina Natural Sweets | 身体と心がよろこぶおやつ</title>
+  <meta name="description" content="Emina Natural Sweetsは千葉県旭市にある、小麦・白砂糖・合成添加物不使用の植物性100%スイーツのお店です。ロースイーツ、グルテンフリー焼き菓子、わんちゃんも食べられるクッキーをご用意しています。">
+  <meta name="keywords" content="Emina Natural Sweets, ロースイーツ, グルテンフリー, 千葉, 旭市, 植物性, 無添加, わんちゃんクッキー">
+  <meta property="og:title" content="Emina Natural Sweets | 身体と心がよろこぶおやつ">
+  <meta property="og:description" content="小麦・白砂糖・合成添加物不使用。植物性100%のロースイーツ・グルテンフリー焼き菓子のお店。千葉県旭市。">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================
+       HEADER
+       ======================================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#top" class="header-logo" aria-label="Emina Natural Sweets トップへ">
+        <img src="img/ロゴ.jpg" alt="Emina Natural Sweets ロゴ" class="header-logo-img">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#concept">コンセプト</a></li>
+          <li><a href="#gallery">スイーツ</a></li>
+          <li><a href="#dog-cookie">わんちゃんクッキー</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#store">店舗情報</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Button -->
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <nav
+    class="mobile-nav"
+    id="mobileNav"
+    aria-label="モバイルナビゲーション"
+    aria-hidden="true"
+  >
+    <!-- Close Button inside the menu for clear navigation -->
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="メニューを閉じる">
+      <span class="close-icon">&times;</span>
+      <span class="close-text">CLOSE</span>
+    </button>
+
+    <div class="mobile-nav-content">
+      <img src="img/ロゴ.jpg" alt="Emina Natural Sweets" class="mobile-nav-logo">
+      
+      <ul class="mobile-nav-list">
+        <li>
+          <a href="#concept" class="mobile-nav-link">
+            <span class="en">Concept</span>
+            <span class="ja">コンセプト</span>
+          </a>
+        </li>
+        <li>
+          <a href="#gallery" class="mobile-nav-link">
+            <span class="en">Sweets</span>
+            <span class="ja">スイーツ</span>
+          </a>
+        </li>
+        <li>
+          <a href="#dog-cookie" class="mobile-nav-link">
+            <span class="en">Dog Cookie</span>
+            <span class="ja">わんちゃんクッキー</span>
+          </a>
+        </li>
+        <li>
+          <a href="#menu" class="mobile-nav-link">
+            <span class="en">Menu</span>
+            <span class="ja">メニュー</span>
+          </a>
+        </li>
+        <li>
+          <a href="#store" class="mobile-nav-link">
+            <span class="en">Shop Info</span>
+            <span class="ja">店舗情報</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-nav-footer">
+        <a href="tel:09024191400" class="mobile-nav-tel">090-2419-1400</a>
+        <a href="https://www.instagram.com/emina.naturalcafe/" target="_blank" rel="noopener noreferrer" class="mobile-nav-instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+          </svg>
+          @emina.naturalcafe
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- ========================================
+         HERO
+         ======================================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      
+      <!-- 1. Slideshow (Aspect ratio fixed, PC/Mobile Full Width) -->
+      <div class="hero-slideshow-container">
+        <div class="hero-slideshow">
+          <div class="hero-slide active" style="background-image: url('img/sweets1.webp');"></div>
+          <div class="hero-slide" style="background-image: url('img/sweets2.webp');"></div>
+          <div class="hero-slide" style="background-image: url('img/sweets3.webp');"></div>
+          <div class="hero-slide" style="background-image: url('img/sweets4.webp');"></div>
+          <div class="hero-slide" style="background-image: url('img/わんちゃんクッキー1.webp');"></div>
+        </div>
+      </div>
+
+      <!-- 2. Bottom Content (Logo + Taglines) inside Container -->
+      <div class="container">
+        <div class="hero-content-bottom">
+          <img src="img/ロゴ.jpg" alt="Emina Natural Sweets ロゴ" class="hero-bottom-logo">
+          
+          <h1 class="hero-tagline" id="hero-heading">
+            身体と心がよろこぶおやつ
+          </h1>
+
+          <p class="hero-sub">食べるほど健康になる</p>
+
+          <p class="hero-note">小麦・白砂糖・合成添加物不使用 &nbsp;|&nbsp; 素材を大切に手作り</p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         CONCEPT
+         ======================================== -->
+    <section class="concept" id="concept" aria-labelledby="concept-heading">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="concept-heading">Concept</h2>
+          <div class="section-deco">
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+          </div>
+          <p class="section-subtitle" style="margin-top:0.8rem;">わたしたちのこだわり</p>
+        </div>
+
+        <div class="concept-grid">
+
+          <!-- Card 1 -->
+          <div class="concept-card fade-up">
+            <div class="concept-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4a7c59" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10"/>
+                <path d="M12 2c0 5.5 4.5 10 10 10"/>
+                <path d="M7 12c0-2.8 2.2-5 5-5"/>
+              </svg>
+            </div>
+            <span class="concept-badge">植物性100%</span>
+            <h3>ロースイーツ</h3>
+            <p>植物性の素材だけを使ったロースイーツ。素材本来の美味しさを最大限に活かしています。</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="concept-card fade-up">
+            <div class="concept-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4a7c59" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 11l19-9-9 19-2-8-8-2z"/>
+              </svg>
+            </div>
+            <span class="concept-badge">グルテンフリー</span>
+            <h3>焼き菓子</h3>
+            <p>小麦粉を使わないグルテンフリーの焼き菓子。どなたにも安心してお楽しみいただけます。</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="concept-card fade-up">
+            <div class="concept-icon red" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#c05c6e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <span class="concept-badge">無添加</span>
+            <h3>小麦・白砂糖・<br>合成添加物不使用</h3>
+            <p>余分なものを一切加えない自然のままの美味しさ。食べるたびに身体が喜びます。</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="concept-card fade-up">
+            <div class="concept-icon red" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#c05c6e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <span class="concept-badge">手作り</span>
+            <h3>素材を大切に手作り</h3>
+            <p>一つひとつ丁寧に手作り。素材のよさを引き出した、心を込めたスイーツをお届けします。</p>
+          </div>
+
+        </div>
+
+        <div class="concept-message fade-up">
+          <p>
+            <span class="nobr">「元気になってほしい」という思いを込めて、</span><br>
+            <span class="nobr">身体と心の両方がよろこぶ、</span><br>
+            <span class="nobr">本物の美味しさを追求しています。</span>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         SWEETS GALLERY
+         ======================================== -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="gallery-heading">Sweets Gallery</h2>
+          <div class="section-deco">
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+          </div>
+          <p class="section-subtitle" style="margin-top:0.8rem;">スイーツギャラリー</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="img/sweets1.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets2.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets3.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets4.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets5.png"   alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets6.png"   alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets7.png"   alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets8.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets9.webp"  alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/sweets10.webp" alt="スイーツ" loading="lazy"></div>
+          <div class="gallery-item"><img src="img/スクリーンショット 2026-08-01 170006.png" alt="グラノーラ" loading="lazy"></div>
+        </div>
+
+        <div class="gallery-cta fade-up">
+          <p>
+            スイーツは日々新しい商品を作成中です。<br>
+            最新情報・詳しい内容はInstagramをご確認ください。
+          </p>
+          <a
+            href="https://www.instagram.com/emina.naturalcafe/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-red"
+            id="gallery-instagram-btn"
+          >
+            Instagram をみる
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         DOG COOKIE
+         ======================================== -->
+    <section class="dog-cookie" id="dog-cookie" aria-labelledby="dog-cookie-heading">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="dog-cookie-heading">Dog Cookie</h2>
+          <div class="section-deco">
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+          </div>
+          <p class="section-subtitle" style="margin-top:0.8rem;">わんちゃんクッキー</p>
+        </div>
+
+        <div class="dog-cookie-inner">
+
+          <!-- Images -->
+          <div class="dog-cookie-images fade-up">
+            <img src="img/わんちゃんクッキー1.webp" alt="わんちゃんクッキー" loading="lazy">
+            <img src="img/わんちゃんクッキー2.webp" alt="わんちゃんクッキー" loading="lazy">
+          </div>
+
+          <!-- Content -->
+          <div class="dog-cookie-content fade-up">
+            <p class="dog-cookie-lead">飼い主も一緒に食べられる</p>
+            <h3 class="dog-cookie-title">
+              魔法のしつけクッキー
+            </h3>
+
+            <p class="dog-cookie-copy">
+              買ってきた袋を見せただけで、おめめを輝かせて<br>
+              「早くちょうだい！ちょうだい！」が止まらなくなっちゃう。<br>
+              時にはしつけにならないくらい大人気です。
+            </p>
+
+            <div class="dog-cookie-features">
+              <div class="feature-item">
+                <span class="feature-dot"></span>
+                <span>米粉とおから粉がベース</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-dot"></span>
+                <span>かぼちゃ本来のやさしい甘み</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-dot"></span>
+                <span>お砂糖・添加物は一切不使用</span>
+              </div>
+            </div>
+
+            <div class="dog-cookie-note">
+              原材料は店内に掲示しております。
+            </div>
+
+            <p class="dog-cookie-shipping">
+              地方発送も可能です。<br>
+              詳しくはInstagramのDMにご連絡ください。
+            </p>
+
+            <div class="dog-cookie-actions">
+              <a
+                href="https://www.instagram.com/emina.naturalcafe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-red"
+                id="dog-cookie-instagram-btn"
+              >
+                Instagram DMで問い合わせる
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         MENU
+         ======================================== -->
+    <section class="menu" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="menu-heading">Menu</h2>
+          <div class="section-deco">
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+          </div>
+          <p class="section-subtitle" style="margin-top:0.8rem;">ドリンクメニュー</p>
+        </div>
+
+        <div class="menu-wrap fade-up">
+          <!--
+            ドリンクメニュー画像の挿入方法:
+            1. メニュー画像を img フォルダに保存します（例: img/drink-menu.jpg）
+            2. 下記の <div class="menu-img-area ..."> を以下のように書き換えてください:
+
+            <div class="menu-img-area">
+              <img src="img/drink-menu.jpg" alt="ドリンクメニュー">
+            </div>
+          -->
+          <div class="menu-img-area" id="menu-img-area">
+            <div class="menu-placeholder">
+              <strong>ドリンクメニュー</strong>
+              <p>画像準備中</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         STORE INFO
+         ======================================== -->
+    <section class="store" id="store" aria-labelledby="store-heading">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="store-heading">Shop Info</h2>
+          <div class="section-deco">
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+            <div class="section-deco-dot"></div>
+          </div>
+          <p class="section-subtitle" style="margin-top:0.8rem;">店舗情報</p>
+        </div>
+
+        <div class="store-inner">
+
+          <!-- Left: Photo + Map -->
+          <div class="store-left fade-up">
+            <div class="store-photo">
+              <img src="img/店外.webp" alt="Emina Natural Sweets 店舗外観" loading="lazy">
+            </div>
+            <div class="store-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.506!2d140.6817978!3d35.7252833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60231f48167b9283%3A0x6347b9da963d2dad!2sEmina%20Natural%20Sweets!5e0!3m2!1sja!2sjp!4v1722497000000!5m2!1sja!2sjp"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Emina Natural Sweets の地図"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right: Details -->
+          <div class="store-details fade-up">
+
+            <div class="store-info-list" role="list">
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">店舗名</div>
+                <div class="store-info-value">Emina Natural Sweets</div>
+              </div>
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">住所</div>
+                <div class="store-info-value">
+                  〒289-2613<br>
+                  千葉県旭市後草2343-36
+                </div>
+              </div>
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">電話</div>
+                <div class="store-info-value">
+                  <a href="tel:09024191400" class="tel-link" id="tel-link">090-2419-1400</a>
+                </div>
+              </div>
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">営業時間</div>
+                <div class="store-info-value">11:00 〜 15:00</div>
+              </div>
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">定休日</div>
+                <div class="store-info-value">
+                  月・火・金
+                  <span class="store-note-small">
+                    営業時間・定休日以外でも、ご連絡いただければ営業可能です。
+                  </span>
+                </div>
+              </div>
+
+              <div class="store-info-row" role="listitem">
+                <div class="store-info-label">駐車場</div>
+                <div class="store-info-value">敷地内の道路上にお停めください</div>
+              </div>
+
+            </div>
+
+            <!-- Contact Note -->
+            <div class="store-contact-box">
+              <strong>ご予約について</strong>
+              当日のご予約はお電話にて承ります。<br>
+              前日までのご予約はInstagramにてご連絡いただけますと幸いです。
+              <strong>お持ち帰りの際</strong>
+              お持ち帰り用の保冷バッグをご持参ください。
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="store-cta">
+              <a
+                href="tel:09024191400"
+                class="btn btn-primary"
+                id="store-tel-btn"
+              >
+                電話で予約する
+              </a>
+              <a
+                href="https://www.instagram.com/emina.naturalcafe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                id="store-instagram-btn"
+              >
+                Instagramで予約する
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+  <footer class="footer" id="footer">
+    <img
+      src="img/ロゴ.jpg"
+      alt="Emina Natural Sweets"
+      class="footer-logo"
+    >
+    <p class="footer-name">Emina Natural Sweets</p>
+    <p class="footer-address">〒289-2613 千葉県旭市後草2343-36</p>
+
+    <nav aria-label="フッターナビゲーション">
+      <ul class="footer-nav">
+        <li><a href="#concept">コンセプト</a></li>
+        <li><a href="#gallery">スイーツ</a></li>
+        <li><a href="#dog-cookie">わんちゃんクッキー</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#store">店舗情報</a></li>
+      </ul>
+    </nav>
+
+    <a
+      href="https://www.instagram.com/emina.naturalcafe/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="footer-instagram"
+      id="footer-instagram-link"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      @emina.naturalcafe
+    </a>
+
+    <p class="footer-copy">&copy; 2026 Emina Natural Sweets. All rights reserved.</p>
+  </footer>
+
+
+  <!-- ========================================
+       JAVASCRIPT
+       ======================================== -->
+  <script>
+    /* ----- Hamburger Menu ----- */
+    const hamburger  = document.getElementById('hamburger');
+    const mobileNav  = document.getElementById('mobileNav');
+    const mobileNavClose = document.getElementById('mobileNavClose');
+    const mobileLinks = mobileNav.querySelectorAll('.mobile-nav-list a');
+
+    function openMenu() {
+      hamburger.classList.add('active');
+      mobileNav.classList.add('active');
+      hamburger.setAttribute('aria-expanded', 'true');
+      mobileNav.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      document.body.classList.add('menu-open');
+    }
+
+    function closeMenu() {
+      hamburger.classList.remove('active');
+      mobileNav.classList.remove('active');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileNav.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      document.body.classList.remove('menu-open');
+    }
+
+    hamburger.addEventListener('click', () => {
+      if (hamburger.classList.contains('active')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    mobileNavClose.addEventListener('click', closeMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    /* ----- Header scroll effect ----- */
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    /* ----- Scroll Fade-in ----- */
+    const fadeTargets = document.querySelectorAll('.fade-up');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      fadeTargets.forEach(el => observer.observe(el));
+    } else {
+      /* Fallback for older browsers */
+      fadeTargets.forEach(el => el.classList.add('visible'));
+    }
+
+    /* ----- Gallery items stagger ----- */
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    if ('IntersectionObserver' in window) {
+      const galleryObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, i) => {
+          if (entry.isIntersecting) {
+            const delay = Array.from(galleryItems).indexOf(entry.target) * 60;
+            setTimeout(() => {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }, delay);
+            galleryObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      galleryItems.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        galleryObserver.observe(el);
+      });
+    }
+
+    /* ----- Hero Slideshow ----- */
+    const slides = document.querySelectorAll('.hero-slide');
+    let currentSlide = 0;
+
+    function nextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+
+    if (slides.length > 0) {
+      setInterval(nextSlide, 4000);
+    }
+  </script>
+
+  <!-- Floating Instagram Button -->
+  <a
+    href="https://www.instagram.com/emina.naturalcafe/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-instagram"
+    id="floating-instagram-btn"
+    aria-label="Instagramを開く"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+    </svg>
+  </a>
+
+</body>
+</html>
