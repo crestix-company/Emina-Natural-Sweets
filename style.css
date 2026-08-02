@@ -698,23 +698,19 @@ ul { list-style: none; }
 
 .menu-img-area {
   width: 100%;
-  min-height: 360px;
-  background: #d8d2ca;
+  max-width: 600px;
+  margin: 0 auto;
   border-radius: var(--r-lg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
   box-shadow: var(--shadow-md);
-  border: 2px dashed #b8b0a8;
-  position: relative;
+  border: 1px solid var(--cream-dark);
+  background: var(--white);
 }
 
 /* When an actual image is loaded, hide the placeholder overlay */
 .menu-img-area img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
   display: block;
 }
 
