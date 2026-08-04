@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20260804-1">
 </head>
 <body>
 
@@ -386,17 +386,23 @@
         </div>
 
         <div class="menu-wrap fade-up">
-          <!--
-            ドリンクメニュー画像の挿入方法:
-            1. メニュー画像を img フォルダに保存します（例: img/drink-menu.jpg）
-            2. 下記の <div class="menu-img-area ..."> を以下のように書き換えてください:
-
-            <div class="menu-img-area">
-              <img src="img/drink-menu.jpg" alt="ドリンクメニュー">
+          <div class="popular-drinks">
+            <div class="popular-drinks-photo">
+              <img src="img/popular-drinks.jpg" alt="人気ドリンクのミネラルカシスソーダ、野菜たっぷりグリーン、ミネラルカシスオレンジ" loading="lazy">
             </div>
-          -->
+            <div class="popular-drinks-copy">
+              <p class="popular-drinks-kicker">Popular Drinks</p>
+              <h3>人気のドリンク</h3>
+              <ol class="popular-drinks-list">
+                <li><span>1</span>ミネラルカシスソーダ</li>
+                <li><span>2</span>野菜たっぷりグリーン</li>
+                <li><span>3</span>ミネラルカシスオレンジ</li>
+              </ol>
+            </div>
+          </div>
+
           <div class="menu-img-area" id="menu-img-area">
-            <img src="img/ドリンクメニュー.jpg" alt="Emina Natural Sweets ドリンクメニュー" loading="lazy">
+            <img src="img/drink-menu-202608.jpg" alt="Emina Natural Sweets ドリンクメニュー" loading="lazy">
           </div>
         </div>
 
@@ -473,7 +479,7 @@
                 <div class="store-info-value">
                   月・火・金
                   <span class="store-note-small">
-                    営業時間・定休日以外でも、ご連絡いただければ営業可能です。
+                    定休日でも、事前にご連絡いただければ、できる限り対応いたします。
                   </span>
                 </div>
               </div>
